@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">nfc_reader</string>
+    <string name="share_log_btn">Share Log</string>
+    <string name="hint_text">Ready. Please tap an NFC card.</string>
+    <string name="verbose_mode">Verbose Mode</string>
+    <string name="header_text">NFC EMV Reader</string>
+</resources>
